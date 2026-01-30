@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>MovieHub</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="logo">🎬 MovieHub</div>
+  <nav>
+    <a href="#movies">Movies</a>
+    <a href="#about">About</a>
+    <a href="#help">Help</a>
+    <a href="#login">Login</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h1>Discover Movies</h1>
+  <p>Search, filter, and explore top movies</p>
+</section>
+
+<section class="controls">
+  <input type="text" id="search" placeholder="Search movies..." onkeyup="applyFilters()">
+
+  <select id="category" onchange="applyFilters()">
+    <option value="all">All Categories</option>
+    <option value="Action">Action</option>
+    <option value="Drama">Drama</option>
+    <option value="Sci-Fi">Sci-Fi</option>
+    <option value="Thriller">Thriller</option>
+  </select>
+</section>
+
+<section id="movies" class="movies"></section>
+
+<section id="about" class="info">
+  <h2>About MovieHub</h2>
+  <p>
+    MovieHub is a professional demo movie platform built using HTML, CSS, and JavaScript.
+    It allows users to explore movies with search, filters, and ratings.
+  </p>
+</section>
+
+<section id="help" class="info">
+  <h2>Help & Support</h2>
+  <p>
+    Use the search bar to find movies. Filter by category to explore genres.
+    Ratings help you choose the best movies.
+  </p>
+</section>
+
+<section id="login" class="info">
+  <h2>Login</h2>
+  <input type="text" placeholder="Username">
+  <input type="password" placeholder="Password">
+  <button>Login</button>
+</section>
+
+<footer class="footer">
+  © 2026 MovieHub. All rights reserved.
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>

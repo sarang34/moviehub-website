@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Movie Details</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<a class="back" href="index.html">← Back</a>
+
+<div id="detail" class="detail"></div>
+
+<script>
+const movies = [
+    {id:1,title:"Pathaan",category:"Action",rating:4.5,img:"images/pathaan.jpg",desc:"High-octane spy thriller starring Shah Rukh Khan."},
+    {id:2,title:"Wood",category:"Drama",rating:4.0,img:"images/wood.jpg",desc:"A survival drama set deep in a mysterious forest."},
+    {id:3,title:"Avatar",category:"Sci-Fi",rating:5.0,img:"images/avatar.jpg",desc:"Epic sci-fi journey on the planet Pandora."},
+    {id:4,title:"Coming Soon",category:"Action",rating:3.5,img:"images/placeholder.jpg",desc:"Upcoming blockbuster movie."}
+];
+
+const id = Number(new URLSearchParams(location.search).get("id"));
+const m = movies.find(x => x.id === id);
+
+document.getElementById("detail").innerHTML = `
+    <img src="${m.img}">
+    <div>
+        <h1>${m.title}</h1>
+        <p><b>Category:</b> ${m.category}</p>
+        <p><b>Rating:</b> ⭐ ${m.rating}</p>
+        <p>${m.desc}</p>
+    </div>
+`;
+</script>
+
+</body>
+</html>
